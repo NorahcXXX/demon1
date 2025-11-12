@@ -1,0 +1,4 @@
+"""
+FastAPI RAG Demo Application
+"""
+

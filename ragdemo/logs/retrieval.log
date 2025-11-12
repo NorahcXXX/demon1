@@ -1,0 +1,20 @@
+2025-11-13 00:30:10 - app - INFO - 正在加载BGE-M3模型: D:\zero-one\test\ragdemo\models\bge-m3
+2025-11-13 00:30:13 - FlagEmbedding.finetune.embedder.encoder_only.m3.runner - INFO - loading existing colbert_linear and sparse_linear---------
+2025-11-13 00:30:13 - app - INFO - BGE-M3模型加载成功
+2025-11-13 00:30:23 - app - ERROR - 连接Milvus失败: <MilvusException: (code=2, message=Fail connecting to server on localhost:19530, illegal connection params or server unavailable)>
+2025-11-13 00:57:11 - app - INFO - 正在加载BGE-M3模型: models/bge-m3
+2025-11-13 00:57:14 - FlagEmbedding.finetune.embedder.encoder_only.m3.runner - INFO - loading existing colbert_linear and sparse_linear---------
+2025-11-13 00:57:14 - app - INFO - BGE-M3模型加载成功
+2025-11-13 00:57:24 - app - ERROR - 连接Milvus失败: <MilvusException: (code=2, message=Fail connecting to server on localhost:19530, illegal connection params or server unavailable)>
+2025-11-13 02:43:32 - app - INFO - 正在加载BGE-M3模型: models/bge-m3
+2025-11-13 02:43:36 - FlagEmbedding.finetune.embedder.encoder_only.m3.runner - INFO - loading existing colbert_linear and sparse_linear---------
+2025-11-13 02:43:36 - app - INFO - BGE-M3模型加载成功
+2025-11-13 02:43:36 - app - INFO - 成功连接到Milvus: localhost:19530
+2025-11-13 02:43:37 - app - INFO - 集合 'text_embeddings' 创建成功
+2025-11-13 02:43:37 - app - INFO - 集合已加载到内存
+2025-11-13 02:43:37 - app - INFO - 应用启动中...
+2025-11-13 02:43:37 - app - INFO - 异步检索日志记录器已启动
+2025-11-13 02:43:37 - app - INFO - 应用启动完成
+2025-11-13 02:55:09 - app - INFO - 应用关闭中...
+2025-11-13 02:55:09 - app - INFO - 异步检索日志记录器已停止
+2025-11-13 02:55:09 - app - INFO - 应用关闭完成
